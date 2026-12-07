@@ -1,0 +1,25 @@
+﻿{
+  "id": "./",
+  "name": "Shakespeare · Atelier d’anglais",
+  "short_name": "Shakespeare",
+  "lang": "fr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "theme_color": "#26214e",
+  "background_color": "#fafaff",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
